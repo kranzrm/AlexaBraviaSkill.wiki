@@ -4,7 +4,7 @@
 		display: table-cell;
 		vertical-align: middle }
 </style>
-<DIV class=LogoHeader>
+<DIV class="middle">
 <P style="display table-cell; vertical-align:middle">
 <img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/alexa_ico.png" width="50">
 +
