@@ -5,7 +5,7 @@
 		vertical-align: middle }
 </style>
 <DIV class=LogoHeader>
-<P>
+<P align="center">
 <img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/alexa_ico.png" width="50">
 +
 <img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/aws-lambda.png" width="60">
