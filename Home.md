@@ -1,5 +1,5 @@
 
-<img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/alexa-ico.png" width="50">
+<img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/alexa_ico.png" width="50">
 
 [[https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/alexa-ico.png|alt=alexa]]
 [[https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/aws-lambda.png|alt=aws-lambda]]
