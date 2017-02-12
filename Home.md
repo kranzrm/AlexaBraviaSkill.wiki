@@ -1,4 +1,4 @@
-<div style="vertical-align:middle">
+<div style="vertical-align:middle;display:flex;align-items:center">
 <img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/alexa_ico.png" width="50">
 <big>+</big>
 <img src="https://github.com/kranzrm/AlexaBraviaSkill/wiki/img/aws-lambda.png" width="60">
